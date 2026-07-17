@@ -1,0 +1,39 @@
+{
+    "8855223328": {
+        "firebase_url": "https://harit-ae643-default-rtdb.firebaseio.com",
+        "firebase_auth": "",
+        "device_id": "c3dee4a6e529c648",
+        "is_active": true,
+        "state": "IDLE",
+        "manual_sim": 0,
+        "manual_phone": "8919730925",
+        "phone_numbers": [],
+        "auto_sim": 1
+    },
+    "8769651906": {
+        "firebase_url": "https://super-income-d7382-default-rtdb.firebaseio.com",
+        "firebase_auth": "",
+        "device_id": "3684544014962407",
+        "is_active": true,
+        "state": "IDLE",
+        "phone_numbers": [
+            "9284716175",
+            "8007526817"
+        ]
+    },
+    "8364392605": {
+        "firebase_url": "https://rahul-5280a-default-rtdb.firebaseio.com",
+        "firebase_auth": "",
+        "device_id": "ab7dcd053f05ae71",
+        "is_active": true,
+        "state": "IDLE",
+        "phone_numbers": []
+    },
+    "6887482746": {
+        "firebase_url": "",
+        "firebase_auth": "",
+        "device_id": "",
+        "is_active": false,
+        "state": "AWAITING_FIREBASE_URL"
+    }
+}
